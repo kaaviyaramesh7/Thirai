@@ -1,28 +1,6 @@
-# THIRAI — Tamil Cinema • Stars • Albums
+# THIRAI — Al Jazeera-inspired editorial redesign
 
-A responsive static website starter for a Tamil entertainment and celebrity-album site.
+This is a visual redesign of the THIRAI static website. It uses a black masthead, yellow breaking-news ticker and accents, compact editorial navigation, a lead-story plus latest-stories layout, news cards, photo albums, wedding gallery and movie updates. Existing supplied photographs and gallery interactions are retained.
 
-## Included
-- Featured trailer link: GURU THE MENTOR
-- Dianasri photo gallery (5 supplied photos)
-- Actor L. Ashwin Kumar (Ashwin) and K. Bhuvaneswari wedding gallery (3 supplied photos)
-- Irulan teaser gallery (3 supplied posters)
-- Responsive layout, image lightbox, keyboard navigation
-- Plain HTML, CSS and JavaScript — no paid framework or backend
-
-## Preview locally
-Open `index.html` in a browser. For best results, run a simple local server from this folder:
-`python -m http.server 8000`
-Then visit `http://localhost:8000`.
-
-## Publish free with GitHub Pages
-1. Create a free GitHub account and a new repository (for example `thirai-site`).
-2. Upload all files and the `images` folder from this package.
-3. In the repository, open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. GitHub Pages will provide your public website URL.
-
-## Before publishing
-- Confirm you have permission to publish each photo/poster. Add credits and source links as required.
-- Update the website title, logo, navigation and captions as your site grows.
-- This is a static starter; it does not yet include an admin panel, database, or automatic news feed.
+## Publish on GitHub Pages
+Replace the root `index.html`, `style.css`, `script.js`, and `images/` in the repository with these files. Keep the files at the repository root. Commit the changes to the Pages branch.
